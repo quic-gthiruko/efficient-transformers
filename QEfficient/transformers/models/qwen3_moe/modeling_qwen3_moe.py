@@ -401,10 +401,13 @@ class QEffQwen3MoeForCausalLM(Qwen3MoeForCausalLM):
         inputs_embeds: Optional[torch.FloatTensor] = None,
         batch_index: Optional[torch.LongTensor] = None,
         use_cache: Optional[bool] = None,
+        output_attentions: bool | None = None,
         output_hidden_states: Optional[bool] = None,
+        return_dict: bool | None = None,
         cache_position: Optional[torch.LongTensor] = None,
         **kwargs,
     ) -> MoeCausalLMOutputWithPast:
+        # Accept the shared sampler's output controls; the QEff decoder has a fixed output structure.
         output_hidden_states = (
             output_hidden_states if output_hidden_states is not None else self.config.output_hidden_states
         )

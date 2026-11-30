@@ -926,6 +926,7 @@ class SamplerTransform:
         QEffGemma3DecoderWrapper,
         QEffGPT2LMHeadModel,
         QEffGPTJForCausalLM,
+        QEffGptOssForCausalLM,
         QEffGraniteForCausalLM,
         QEffGraniteMoeForCausalLM,
         QEffInternDecoderWrapper,
@@ -938,6 +939,7 @@ class SamplerTransform:
         QEffQwen2ForCausalLM,
         QEffQwen_2_5_vl_DecoderWrapper,
         QEffQwen3ForCausalLM,
+        QEffQwen3MoeForCausalLM,
     }
 
     @classmethod
